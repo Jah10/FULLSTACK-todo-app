@@ -261,15 +261,4 @@ docker exec -it todo-postgres psql -U todouser -d tododb -c "SELECT 1"
 - Verify client IDs match in all configs
 - Check redirect URIs in Keycloak client settings
 
-## Next Steps for Extension
-
-1. **Add file uploads** for todos
-2. **Implement todo categories/tags**
-3. **Add due dates and reminders**
-4. **Create todo comments/collaboration**
-5. **Add email notifications**
-6. **Implement audit logs**
-7. **Add data export features**
-8. **Create mobile app** with same backend
-
 This is a production-ready foundation that's modular and extensible!
